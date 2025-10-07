@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Developer Internship | Cognifyz Technologies</title>
+
+  <style>
+    /* 🌐 Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    /* 🔹 NAVBAR STYLING */
+    nav {
+      background-color: #002b5b;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00b4d8;
+    }
+
+    /* 🍔 Hamburger menu (hidden by default) */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background-color: white;
+      margin: 4px 0;
+    }
+
+    input[type="checkbox"] {
+      display: none;
+    }
+
+    /* 📱 Responsive Navbar */
+    @media (max-width: 768px) {
+      .nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #002b5b;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+        display: none;
+      }
+
+      input[type="checkbox"]:checked ~ .nav-links {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* 🔹 HEADER */
+    header {
+      background: linear-gradient(135deg, #007bff, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #007bff;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1rem;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* 🔹 CARDS */
+    .highlights, .qualifications {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* 🔹 CTA */
+    .cta {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .cta button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .cta button:hover {
+      background: #0056b3;
+    }
+
+    /* 🔹 FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #00b4d8;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 NAVIGATION BAR -->
+  <nav>
+    <div class="logo">Cognifyz Technologies</div>
+
+    <!-- Checkbox toggle for mobile menu -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-toggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#highlights">Highlights</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
+      <li><a href="#apply">Apply</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 HEADER SECTION -->
+  <header id="about">
+    <h1>Web Developer Internship Opportunities at Cognifyz Technologies</h1>
+    <p>Join our internship program and gain hands-on experience in modern web technologies with mentorship from industry professionals.</p>
+  </header>
+
+  <!-- 🔹 ABOUT SECTION -->
+  <section>
+    <h2>About the Internship</h2>
+    <p>This internship program is designed for aspiring web developers eager to build real-world projects. Duration: <strong>8 weeks</strong>.</p>
+  </section>
+
+  <!-- 🔹 HIGHLIGHTS SECTION -->
+  <section id="highlights">
+    <h2>Internship Highlights</h2>
+    <div class="highlights">
+      <div class="card">
+        <h3>💼 Real-World Experience</h3>
+        <p>Work on live web development projects and gain practical, resume-worthy skills.</p>
+      </div>
+      <div class="card">
+        <h3>👨‍🏫 Mentorship</h3>
+        <p>Learn directly from experienced developers and get guidance on best practices.</p>
+      </div>
+      <div class="card">
+        <h3>📜 Certification</h3>
+        <p>Receive an official internship certificate from Cognifyz Technologies upon completion.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 QUALIFICATIONS SECTION -->
+  <section id="qualifications">
+    <h2>Desired Qualifications</h2>
+    <div class="qualifications">
+      <div class="card">
+        <h3>💻 Technical Skills</h3>
+        <p>HTML, CSS, JavaScript, and basic understanding of frameworks like React or Bootstrap.</p>
+      </div>
+      <div class="card">
+        <h3>🧠 Additional Skills</h3>
+        <p>Problem-solving, teamwork, and eagerness to learn new technologies.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Education</h3>
+        <p>Students pursuing B.Tech, BCA, or related computer science degrees are welcome.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 CTA SECTION -->
+  <div class="cta" id="apply">
+    <button onclick="window.location.href='https://www.cognifyz.com/careers';">Apply Now</button>
+  </div>
+
+  <!-- 🔹 FOOTER -->
+  <footer id="contact">
+    <p>📧 Email: <a href="mailto:info@cognifyztech.com">info@cognifyztech.com</a> | ☎️ Phone: +91 98765 XXXXX</p>
+    <p>© 2025 Cognifyz Technologies. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
